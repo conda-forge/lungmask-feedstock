@@ -1,5 +1,5 @@
 {% set name = "lungmask" %}
-{% set version = "0.2.22" %}
+{% set version = "0.2.23" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/lungmask-{{ version }}.tar.gz
-  sha256: 3b45632f229306a5968be12860c626d299582b84eb5f29d238590aeaaf22f97c
+  sha256: d7daa79c623c70e6648fcbf3f84ff18649871d3221e6558378de56833abb52f1
 
 build:
   entry_points:
